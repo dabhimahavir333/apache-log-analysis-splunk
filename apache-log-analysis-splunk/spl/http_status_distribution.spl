@@ -1,0 +1,2 @@
+index=main sourcetype=access_common
+| stats count by status
